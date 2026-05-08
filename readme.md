@@ -7,7 +7,7 @@ This project automates the Reconsyde application flow using Playwright.
 ### Automated Flow
 
 * Login to Reconsyde application
-* Manual OTP entry support
+* Manual OTP entry support(Manual OTP entry support can also be integrated into the automation framework when required.)
 * Navigate to Setups
 * Add Connection Adaptor
 * Configure adaptor details
@@ -110,6 +110,7 @@ Screenshots generated:
 # Notes
 
 * Enter OTP manually within 30 seconds during execution.
+* OTP-based authentication can also be automated using session handling, authentication state reuse, or secure bypass mechanisms wherever     permitted.
 * Ensure CSV file exists inside `test-data/` folder.
 * Browser runs in headed mode for visibility.
 
